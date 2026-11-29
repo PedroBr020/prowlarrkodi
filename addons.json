@@ -1,0 +1,15 @@
+{
+  "addons": [
+    {
+      "nome": "Repositório OnePlay",
+      "url": "https://github.com/PedroBr020/prowlarrkodi/raw/refs/heads/main/slyguy.zip"
+    },
+    {
+      "nome": "Elementum",
+      "url": "https://github.com/PedroBr020/prowlarrkodi/raw/refs/heads/main/repository.elementumorg-0.0.7.zip"
+    },
+    {
+      "nome": "vkodi",
+      "url": "https://github.com/PedroBr020/prowlarrkodi/raw/refs/heads/main/vkodi.zip"
+    }
+  ]
