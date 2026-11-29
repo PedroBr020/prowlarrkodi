@@ -1,15 +1,1 @@
-{
-  "addons": [
-    {
-      "nome": "Repositório OnePlay",
-      "url": "https://github.com/PedroBr020/prowlarrkodi/raw/refs/heads/main/slyguy.zip"
-    },
-    {
-      "nome": "Elementum",
-      "url": "https://github.com/PedroBr020/prowlarrkodi/raw/refs/heads/main/repository.elementumorg-0.0.7.zip"
-    },
-    {
-      "nome": "vkodi",
-      "url": "https://github.com/PedroBr020/prowlarrkodi/raw/refs/heads/main/vkodi.zip"
-    }
-  ]
+{"addons":[{"nome":"Repositório OnePlay","url":"https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/repository.nostr-oneplay-1.1.0.zip"},{"nome":"OnePlay Matrix","url":"https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/plugin.video.OnePlay.Matrix-3.4.9.zip"},{"nome":"Jackett2Elementum","url":"https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/plugin.video.jackett2elementum.zip"}]}
